@@ -1,0 +1,21 @@
+# Python
+venv/
+tokenbucket_service/venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Django
+db.sqlite3
+.coverage
+htmlcov/
+*.log
+
+# Node
+node_modules/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.lnk
